@@ -1,3 +1,3 @@
 Welcome to the bingo wiki!
 
-Website deploy on netfiy app
+[bingo](https://bingotheme.com) deploy on netfiy app
